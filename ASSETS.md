@@ -33,18 +33,18 @@ The cover credits Katrina Poydack per the source photograph. Confirm reuse and c
 
 The homepage introduction uses grounds. The former bridge image appears only in the Tokin Tree gallery.
 
-Edit stays.json for profile and comparison content, and home.html.in for the shared header, footer and homepage. Run python build.py with Python 3.10+ to refresh the four static HTML files. The optional tour fields point to the V2 basenames. Only the selected source loads on demand. Use a server with byte-range support for seeking.
+Edit stays.json for profile and comparison content, and home.html.in for the shared header, footer and homepage. Run python build.py with Python 3.10+ to refresh the four static HTML files. The optional tour fields point to the V3 basenames. Only the selected source loads on demand. Use a server with byte-range support for seeking.
 
 The existing Newbook landing page serves all three stays. Confirm the guest arrival address, boat bed layout and Kush Kabin approach before publishing.
 
-The official transparent logo is 420-treehouses-official-logo.webp (654 × 473). All four silent H.264 files and their matching -poster.jpg images are unmodified copies from the approved V2 folder.
+The official transparent logo is 420-treehouses-official-logo.webp (654 × 473). All four silent H.264 files and their matching -poster.jpg and -end.jpg images are unmodified copies from the approved V3 folder. The player displays the final video frame naturally. The end images are companion files. Chapter controls remain disabled pending verified timestamps.
 
 | File | Dimensions | Seconds |
 | --- | --- | --- |
-| kush-kabin-mobile-v2.mp4 | 608 × 1080 | 48.33 |
-| kush-kabin-fullscreen-v2.mp4 | 1280 × 720 | 59.90 |
-| tokin-tree-mobile-v2.mp4 | 540 × 960 | 46.07 |
-| tokin-tree-fullscreen-v2.mp4 | 1280 × 720 | 43.00 |
+| kush-kabin-mobile-v3.mp4 | 608 × 1080 | 43.93 |
+| kush-kabin-fullscreen-v3.mp4 | 1280 × 720 | 45.20 |
+| tokin-tree-mobile-v3.mp4 | 540 × 960 | 36.27 |
+| tokin-tree-fullscreen-v3.mp4 | 1280 × 720 | 36.00 |
 
 ## Final review and launch
 

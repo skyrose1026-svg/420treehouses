@@ -1,6 +1,6 @@
 [
   {
-    "name":"Kush Kabin", "slug":"kush-kabin", "tour":{"mobile":"kush-kabin-mobile-v2","fullscreen":"kush-kabin-fullscreen-v2"},
+    "name":"Kush Kabin", "slug":"kush-kabin", "tour":{"mobile":"kush-kabin-mobile-v3","fullscreen":"kush-kabin-fullscreen-v3"},
     "intro":"Open the French doors and step out onto a balcony among the branches.",
     "heading":"A balcony in the canopy",
     "story":"The stairs wind up to a timber cabin about 35 feet above the garden. Inside, a tree trunk rises through the living space. Light comes in through the gable windows above the queen bed. Downstairs, the couch folds out for two more guests.",
@@ -15,7 +15,7 @@
     }
   },
   {
-    "name":"Tokin Tree", "slug":"tokin-tree", "tour":{"mobile":"tokin-tree-mobile-v2","fullscreen":"tokin-tree-fullscreen-v2"},
+    "name":"Tokin Tree", "slug":"tokin-tree", "tour":{"mobile":"tokin-tree-mobile-v3","fullscreen":"tokin-tree-fullscreen-v3"},
     "intro":"Cross a suspension bridge to a cabin built around a tree, with a sleeping loft above.",
     "heading":"Across the bridge",
     "story":"Climb a flight and a half of stairs and follow the narrow bridge to the front door, about 35 feet off the ground. The main floor has a kitchenette, a full bathroom and a couch that opens into a queen bed. A ship’s ladder leads up to the second queen bed under the sloping roof.",
