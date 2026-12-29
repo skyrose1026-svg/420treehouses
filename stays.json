@@ -1,0 +1,48 @@
+[
+  {
+    "name":"Kush Kabin", "slug":"kush-kabin", "tour":{"mobile":"kush-kabin-mobile-v2","fullscreen":"kush-kabin-fullscreen-v2"},
+    "intro":"Open the French doors and step out onto a balcony among the branches.",
+    "heading":"A balcony in the canopy",
+    "story":"The stairs wind up to a timber cabin about 35 feet above the garden. Inside, a tree trunk rises through the living space. Light comes in through the gable windows above the queen bed. Downstairs, the couch folds out for two more guests.",
+    "facts":["4","Queen bed and full-size sofa bed","Full bathroom inside","Microwave, coffee maker, toaster and mini fridge","Stairs to the elevated cabin. Ask about the approach before arrival.","Check Newbook for dates throughout the year."],
+    "photos":{
+      "kush":"Kush Kabin’s wooden balcony beneath the gable",
+      "approach":"Wooden stairs leading toward Kush Kabin in the afternoon sun",
+      "doors":"French doors to the balcony beside the fold-out couch",
+      "lounge":"Looking down into the sitting room beside the tree trunk",
+      "bed":"Queen bed beneath triangular windows overlooking the trees",
+      "bath":"Kush Kabin bathroom with shower and vanity"
+    }
+  },
+  {
+    "name":"Tokin Tree", "slug":"tokin-tree", "tour":{"mobile":"tokin-tree-mobile-v2","fullscreen":"tokin-tree-fullscreen-v2"},
+    "intro":"Cross a suspension bridge to a cabin built around a tree, with a sleeping loft above.",
+    "heading":"Across the bridge",
+    "story":"Climb a flight and a half of stairs and follow the narrow bridge to the front door, about 35 feet off the ground. The main floor has a kitchenette, a full bathroom and a couch that opens into a queen bed. A ship’s ladder leads up to the second queen bed under the sloping roof.",
+    "facts":["4","Queen bed in the loft and queen sofa bed","Full bathroom on the main floor","Microwave, coffee maker, toaster oven and mini fridge","Stairs and a suspension bridge. Ship’s ladder to the loft.","Check Newbook for dates throughout the year."],
+    "photos":{
+      "tokin":"Tokin Tree at the far end of the suspension bridge",
+      "bridge":"Wooden planks and cable rails leading up to the cabin door",
+      "living":"Convertible couch by the corner windows",
+      "kitchen":"Kitchenette with a wood counter beneath the windows",
+      "ladder":"Ship’s ladder beside the trunk that passes through the cabin",
+      "loft":"Queen bed under the sloping wood ceiling",
+      "shower":"Glass shower and sink in the main-floor bathroom"
+    }
+  },
+  {
+    "name":"USS Mary Jane", "slug":"uss-mary-jane", "tour":null,
+    "intro":"A real sailboat for two, suspended about 35 feet above the forest floor.",
+    "heading":"A berth in the trees",
+    "story":"Walk up the steps and across the boarding ramp to the stern. The boat can sway gently between the trees. Below deck, a compact galley sits beside the sleeping area. Plan for a walk of about 100 feet to the separate bathroom.",
+    "facts":["2","Sleeping space for two aboard the boat. Confirm the bed layout with the property.","Separate bathroom about 100 feet away","Mini fridge, coffee maker and toaster oven","Stairs and a boarding ramp to the boat","Closed in winter. Autumn closure depends on the weather."],
+    "photos":{
+      "hull":"Blue and white sailboat suspended between trees behind safety netting",
+      "steps":"Steps leading up from the woodland floor",
+      "boarding":"Boarding ramp meeting the stern of USS Mary Jane",
+      "deck":"Timber steps up to the boat’s deck",
+      "galley":"Compact galley and sleeping space inside the sailboat",
+      "woods":"Woodland walkway bordered by trees and netting"
+    }
+  }
+]
