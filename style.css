@@ -1,5 +1,5 @@
-@font-face{font-family:Newsreader;src:url(assets/newsreader.ttf);font-display:swap}
-@font-face{font-family:DM;src:url(assets/dmsans.ttf);font-display:swap}
+@font-face{font-family:Newsreader;src:url(assets/newsreader.woff);font-display:swap}
+@font-face{font-family:DM;src:url(assets/dmsans.woff);font-display:swap}
 :root{
   --forest:#23352B; --ink:#171C19; --paper:#F4F0E7; --bark:#82654D; --brass:#C7A76B;
   --display:Newsreader,Georgia,serif; --space:clamp(72px,8vw,132px);
@@ -157,7 +157,7 @@ dd{margin:0}
 .tiles img{aspect-ratio:4/3}
 dialog{width:min(95vw,1080px);background:var(--ink);color:white;padding:12px;border:0;overscroll-behavior:contain}
 dialog::backdrop{background:#101813ed}
-dialog img{height:70svh;object-fit:contain}
+dialog img{height:min(70svh,100dvh - 156px);object-fit:contain}
 dialog:not(.tour) div{display:flex;align-items:center;justify-content:space-between}
 dialog button{display:flex;padding:0 12px;background:none;border:none;cursor:pointer}
 .close{margin-left:auto}
@@ -227,7 +227,11 @@ html:has(dialog[open]){overflow:hidden}
 @media(max-width:650px){.brand img{width:94px}}
 @media(max-width:880px),(max-height:540px){
   .tour{width:100vw}
-  .screen{height:100dvh;padding:4px 10px;gap:4px}
+  .screen{
+    height:100dvh;gap:4px;
+    padding:max(4px,env(safe-area-inset-top)) max(10px,env(safe-area-inset-right))
+            max(4px,env(safe-area-inset-bottom)) max(10px,env(safe-area-inset-left));
+  }
   .stage video{max-height:100%;min-height:0}
   .tools{flex-wrap:wrap;gap:4px}
   .tools button,.tools a{font-size:14px;padding-inline:7px}

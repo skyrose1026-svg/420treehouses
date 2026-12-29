@@ -82,7 +82,6 @@ function openTour(origin) {
   let video;
   let portrait = mobile;
   let fraction = 0;
-  let playing = false;
   let closed = false;
 
   function release() {
@@ -132,9 +131,7 @@ function openTour(origin) {
         next.currentTime = Math.min(fraction * next.duration, Math.max(0, next.duration - 0.25));
       }
     };
-    next.onplay = () => { if (video === next) playing = true; };
-    next.onpause = () => { if (video === next && !next.ended) playing = false; };
-    next.onended = () => { if (video === next) playing = false; };
+    next.onplaying = () => { if (video === next) message.textContent = ''; };
     next.onerror = () => {
       if (video !== next) return;
       message.textContent = 'The walkthrough is unavailable. Try again or explore the photos.';
@@ -149,7 +146,8 @@ function openTour(origin) {
   }
 
   mode.onclick = () => {
-    const shouldResume = playing;
+    // pause() updates paused before the asynchronous pause event is delivered.
+    const shouldResume = !video.paused && !video.ended && !video.error;
     portrait = !portrait;
     loadVariant(shouldResume);
     if (portrait) exitScreen();
@@ -157,7 +155,6 @@ function openTour(origin) {
   };
   replay.onclick = () => {
     if (video.error) { loadVariant(true); return; }
-    if (video.ended) { loadVariant(true); return; }
     video.currentTime = 0;
     video.play().catch(() => {});
   };

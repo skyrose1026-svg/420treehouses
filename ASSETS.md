@@ -45,3 +45,13 @@ The official transparent logo is 420-treehouses-official-logo.webp (654 × 473).
 | kush-kabin-fullscreen-v2.mp4 | 1280 × 720 | 59.90 |
 | tokin-tree-mobile-v2.mp4 | 540 × 960 | 46.07 |
 | tokin-tree-fullscreen-v2.mp4 | 1280 × 720 | 43.00 |
+
+## Final review and launch
+
+The preview build includes noindex,nofollow on all four pages. The sharing tags assume https://420treehouses.com/ and the existing room paths. After launch approval, confirm the final origin and clean URLs, check that social crawlers can fetch each image, add canonical links for the confirmed paths, update the robots directive in home.html.in, and regenerate all pages. Verify the host serves MP4 byte ranges and index.html at the directory URLs. Confirm real link cards after the host is accessible.
+
+The two WOFF files use the original font tables compressed for the web. Keep the existing license files with them. The favicon is a transparent 64 px reduction of the official artwork.
+
+## Future drone footage
+
+Confirm property permission, flight restrictions and the Tokin Tree no-drone rule before planning a shoot. After approval, an aerial overview could be a separate gallery item beside the existing walkthrough tile, using the same viewer with its own poster and video configuration. Another option is a short establishing shot in a separately approved edit. Retain the current masters and default hero. Confirm rights and seasonal continuity before review.
